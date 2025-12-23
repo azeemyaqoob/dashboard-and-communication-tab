@@ -282,4 +282,4 @@ vercel
 
 ---
 
-Built with ❤️ for healthcare professionals managing patient data efficiently.
+Built for healthcare professionals managing patient data efficiently.

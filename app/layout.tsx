@@ -10,7 +10,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Healthcare Dashboard",
   description: "Patient management system with calendar and communication tracking",
-  generator: "v0.app",
+  generator: "azeem",
   icons: {
     icon: [
       {
